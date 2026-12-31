@@ -1,0 +1,169 @@
+`<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2b1624">
+  <meta name="description" content="Тёплое новогоднее поздравление и стихи для самого дорогого человека.">
+  <title>Для тебя — с Новым годом!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site-locked">
+  <div class="sky" aria-hidden="true">
+    <div class="moon-glow"></div>
+    <div class="star star-one">✦</div>
+    <div class="star star-two">✧</div>
+        <div class="snowfall" id="snowfall"></div>
+  </div>
+
+  <section class="welcome-screen" id="welcome-screen" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+    <div class="welcome-particles" id="welcome-particles" aria-hidden="true"></div>
+    <div class="welcome-content">
+      <p class="welcome-kicker"><span>✧</span> небольшое письмо перед моим небольшим подарком <span>✧</span></p>
+      <h1 class="welcome-title" id="welcome-title">Для тебя —<br><em>с любовью, китик</em></h1>
+      <p class="welcome-subtitle">Но сначала открой это письмо</p>
+
+      <div class="scroll-scene" id="scroll-scene">
+        <div class="scroll-rod scroll-rod-top" aria-hidden="true">
+          <span class="scroll-finial"></span><span class="scroll-rod-core"></span><span class="scroll-finial"></span>
+        </div>
+        <article class="scroll-paper" id="scroll-paper" aria-hidden="true">
+          <div class="scroll-paper-inner">
+            <span class="scroll-paper-kicker">с теплом и любовью</span>
+            <h2>Привет, <em>любимость!</em></h2>
+            <p>Я уверен, что ты дошла до этого сайта очень быстро, я постарался придумать что-то интересное. Надеюсь, тебе понравится мой подарок. С Новым годом тебя! А моё большое и полноценное поздравление ждёт тебя чуть ниже :)</p>
+            <span class="scroll-paper-star" aria-hidden="true">✧</span>
+          </div>
+        </article>
+        <div class="scroll-rod scroll-rod-bottom" aria-hidden="true">
+          <span class="scroll-finial"></span><span class="scroll-rod-core"></span><span class="scroll-finial"></span>
+        </div>
+      </div>
+
+      <button class="scroll-action" id="open-scroll" type="button">
+        <span class="scroll-action-icon" aria-hidden="true">✧</span>
+        Развернуть письмо
+      </button>
+      <button class="scroll-action scroll-action-primary" id="enter-site" type="button" hidden>
+        Перейти к поздравлению <span aria-hidden="true">↓</span>
+      </button>
+      <p class="welcome-footnote">для моей самой любимой Анастасии</p>
+    </div>
+  </section>
+
+  <div class="storm-overlay" id="storm-overlay" aria-hidden="true">
+    <div class="storm-vortex" aria-hidden="true"></div>
+    <div class="storm-particles" id="storm-particles" aria-hidden="true"></div>
+  </div>
+
+  <header class="topbar" inert>
+    <a class="signature" href="#home" aria-label="К началу страницы">
+      <span class="signature-mark">✧</span>
+      <span>только для моей неповторимой Анастасии</span>
+    </a>
+    <span class="topbar-note">31 декабря · 2026</span>
+  </header>
+
+  <main id="home" inert>
+    <section class="intro" aria-labelledby="main-title">
+      <div class="eyebrow"><span></span> маленькое новогоднее чудо <span></span></div>
+      <div class="ornament" aria-hidden="true">
+        <span class="ornament-line"></span>
+        <span class="ornament-star">✧</span>
+        <span class="ornament-line"></span>
+      </div>
+      <h1 id="main-title">С Новым годом,<br><em>Настенька!</em></h1>
+      <p class="lead">Я приготовил для тебя кое-что особенное.</p>
+
+      <article class="letter-card">
+        <div class="card-corner corner-tl">✧</div>
+        <div class="card-corner corner-tr">✧</div>
+        <div class="letter-label">несколько слов от меня</div>
+        <div class="letter-divider"><span>❄</span></div>
+        <p class="greeting">
+          Я хочу тебе пожелать в этом новом году успеха. Я уверен, что ты справишься
+          со всем, что тебя беспокоит. Ты очень сильная, упорная и всегда идёшь к
+          своим целям. Я хочу пожелать тебе, чтобы в твоей жизни было больше радости.
+          Пусть тебя в этом году окружает только забота и тепло. С наступающим!
+        </p>
+        <p class="greeting-sign">Спасибо, что ты есть в моей жизни.</p>
+        <div class="card-signature">С теплом, <span>твой китик</span></div>
+        <div class="card-corner corner-bl">✧</div>
+        <div class="card-corner corner-br">✧</div>
+      </article>
+
+      <a class="poems-link" href="#poems">
+        <span>А вот и мои стихи</span>
+        <span class="down-arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <section class="poems-section" id="poems" aria-labelledby="poems-title">
+      <div class="section-heading">
+        <p class="section-kicker">странички, написанные с любовью</p>
+        <h2 id="poems-title">Мои <em>стихи</em> для тебя</h2>
+        <p>На каждой странице слова, написанные с особой любовью</p>
+      </div>
+
+      <div class="poem-tabs" role="tablist" aria-label="Выбор стихотворения">
+        <button class="poem-tab active" id="tab-one" type="button" role="tab" aria-selected="true" aria-controls="poem-one" data-tab="poem-one">
+          <span class="tab-number">01</span> Первый стих
+        </button>
+        <button class="poem-tab" id="tab-two" type="button" role="tab" aria-selected="false" aria-controls="poem-two" data-tab="poem-two" tabindex="-1">
+          <span class="tab-number">02</span> Второй стих
+        </button>
+      </div>
+
+      <div class="poem-paper">
+        <article class="poem-content active" id="poem-one" role="tabpanel" aria-labelledby="tab-one" tabindex="0">
+          <div class="poem-symbol" aria-hidden="true">❄</div>
+          <h3>За что я полюбил тебя</h3>
+          <p class="poem-lines">В тебе столько прекрасного,<br>
+            И им всем меня не понять,<br>
+            Ты настолько красивая и неповторимая,<br>
+            И это у тебя не отнять.
+            <br><br>
+            Береги себя, моя любимая,<br>
+            Моя милая,<br>
+            Моя незаменимая,<br>
+            Я буду всегда по тебе скучать.<br>
+            Приходи, я жду тебя, моё золотко,<br> 
+            Я буду всегда тебя ждать.</p>
+          <span class="poem-footnote">страница первая</span>
+        </article>
+
+        <article class="poem-content" id="poem-two" role="tabpanel" aria-labelledby="tab-two" tabindex="0" hidden>
+          <div class="poem-symbol" aria-hidden="true">✧</div>
+          <h3>Прости меня…</h3>
+          <p class="poem-lines">Прости меня, моя любовь,<br>
+            За всю ту дурость, что я сделал,<br>
+            Я не хотел причинить тебе боль,<br>
+            И ранить сердце не хотел я.
+            <br><br>
+            Мне очень жаль за все слова,<br>
+            За всё, что сделал я когда-то,<br>
+            Я понимаю, что порой<br>
+            Мои поступки неприятны.<br>
+            За каждый раз, где был неправ,<br>
+            Прости меня, моя любовь, я осознал.</p>
+          <span class="poem-footnote">страница вторая</span>
+        </article>
+      </div>
+
+      <p class="closing-note">Пусть эта маленькая страница напоминает тебе,<br>как много тёплых слов можно уместить в одном письме.</p>
+      <a class="back-link" href="#home">↑ Вернуться к поздравлению</a>
+    </section>
+  </main>
+
+  <footer class="footer" inert>
+    <span>Сделано с теплом</span>
+    <span class="footer-star">✧</span>
+    <span>для тебя</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
